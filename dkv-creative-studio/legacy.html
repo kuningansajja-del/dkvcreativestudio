@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111214" />
+  <meta name="description" content="DKV Creative Studio — platform belajar fotografi, videografi, cinematography, dan live streaming untuk siswa SMK DKV." />
+  <title>DKV Creative Studio — Visual Learning Academy</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi utama">
+      <div class="brand-lockup">
+        <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="brand-copy"><strong>DKV <em>STUDIO</em></strong><small>VISUAL LEARNING ACADEMY</small></div>
+      </div>
+      <div class="sidebar-scroll">
+        <p class="nav-label">RUANG BELAJAR</p>
+        <button class="nav-link active" data-nav="dashboard"><span class="nav-icon" data-icon="grid"></span><span>Dashboard</span></button>
+        <button class="nav-link" data-nav="learn"><span class="nav-icon" data-icon="book"></span><span>Mulai Belajar</span><span class="nav-arrow">⌄</span></button>
+        <div class="nav-subgroup">
+          <button class="nav-sublink" data-open-course="photography"><span class="course-dot dot-orange"></span>Fotografi</button>
+          <button class="nav-sublink" data-open-course="videography"><span class="course-dot dot-red"></span>Videografi</button>
+          <button class="nav-sublink" data-open-course="cinematography"><span class="course-dot dot-purple"></span>Cinematography</button>
+          <button class="nav-sublink" data-open-course="streaming"><span class="course-dot dot-blue"></span>Live Streaming</button>
+        </div>
+        <p class="nav-label nav-label-spaced">LAB, PROYEK & INDUSTRI</p>
+        <button class="nav-link" data-nav="assistant"><span class="nav-icon" data-icon="spark"></span><span>Asisten Belajar AI</span></button>
+        <button class="nav-link" data-nav="cameras"><span class="nav-icon" data-icon="camera"></span><span>Ensiklopedia Kamera</span></button>
+        <button class="nav-link" data-nav="product-studio"><span class="nav-icon" data-icon="image"></span><span>Product Photography Studio</span></button>
+        <button class="nav-link" data-nav="creative-ecosystem"><span class="nav-icon" data-icon="video"></span><span>Creative Production Ecosystem</span></button>
+        <button class="nav-link" data-nav="paths"><span class="nav-icon" data-icon="layers"></span><span>Learning Path</span></button>
+        <button class="nav-link" data-nav="projects"><span class="nav-icon" data-icon="users"></span><span>Manajemen Proyek</span></button>
+        <button class="nav-link" data-nav="equipment"><span class="nav-icon" data-icon="monitor"></span><span>Studio & Inventaris</span></button>
+        <button class="nav-link" data-nav="peer"><span class="nav-icon" data-icon="star"></span><span>Kritik & Peer Review</span></button>
+        <button class="nav-link" data-nav="production"><span class="nav-icon" data-icon="video"></span><span>Digital Production Studio</span></button>
+        <button class="nav-link" data-nav="challenges"><span class="nav-icon" data-icon="target"></span><span>Creative Challenge</span></button>
+        <button class="nav-link" data-nav="career"><span class="nav-icon" data-icon="arrow"></span><span>Karier & Industri</span></button>
+        <button class="nav-link" data-nav="analytics"><span class="nav-icon" data-icon="grid"></span><span>Teacher Analytics</span></button>
+        <button class="nav-link" data-nav="certificates"><span class="nav-icon" data-icon="star"></span><span>Sertifikat Digital</span></button>
+        <p class="nav-label nav-label-spaced">ALAT & EVALUASI</p>
+        <button class="nav-link" data-nav="tutorials"><span class="nav-icon" data-icon="play"></span><span>Video Tutorial</span><span class="nav-count">↗</span></button>
+        <button class="nav-link" data-nav="simulator"><span class="nav-icon" data-icon="sliders"></span><span>Simulasi Interaktif</span></button>
+        <button class="nav-link" data-nav="quizzes"><span class="nav-icon" data-icon="check"></span><span>Bank Soal</span></button>
+        <button class="nav-link" data-nav="tasks"><span class="nav-icon" data-icon="clipboard"></span><span>Tugas & Praktik</span><span class="nav-badge" id="taskBadge">2</span></button>
+        <button class="nav-link" data-nav="portfolio"><span class="nav-icon" data-icon="image"></span><span>Portofolio</span></button>
+        <button class="nav-link" data-nav="glossary"><span class="nav-icon" data-icon="search"></span><span>Glosarium & Tools</span></button>
+        <p class="nav-label nav-label-spaced">PENGELOLAAN</p>
+        <button class="nav-link" data-nav="teacher"><span class="nav-icon" data-icon="users"></span><span>Administrasi Guru</span><span class="nav-lock" id="teacherLock">•</span></button>
+        <button class="nav-link" data-nav="curriculum"><span class="nav-icon" data-icon="layers"></span><span>Kurikulum</span></button>
+        <button class="nav-link" data-nav="settings"><span class="nav-icon" data-icon="sliders"></span><span>Pengaturan</span></button>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="sidebar-help"><div class="help-spark">✦</div><div><strong>Siap berkarya?</strong><small>Latihan hari ini membangun<br />portofolio esok hari.</small></div><button data-nav="tasks" aria-label="Buka tugas">↗</button></div>
+        <button class="profile-mini" data-action="open-profile">
+          <span class="avatar avatar-orange" id="sideAvatar">R</span>
+          <span class="profile-mini-text"><strong id="sideName">Raka Pratama</strong><small id="sideRole">Siswa · XI DKV 1</small></span>
+          <span class="profile-more">•••</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu" id="mobileMenu" aria-label="Buka navigasi"><span></span><span></span><span></span></button>
+          <div class="breadcrumb"><span>DKV Creative Studio</span><b>/</b><strong id="crumbCurrent">Dashboard</strong></div>
+        </div>
+        <div class="topbar-actions">
+          <label class="global-search"><span data-icon="search"></span><input id="globalSearch" type="search" placeholder="Cari materi, istilah, atau topik…" autocomplete="off" /><kbd>⌘ K</kbd></label>
+          <button class="icon-button notification-button" data-action="notifications" title="Notifikasi" aria-label="Notifikasi"><span data-icon="bell"></span><i></i></button>
+          <button class="role-switch" data-action="open-profile"><span class="avatar avatar-small" id="topAvatar">R</span><span><strong id="topName">Raka</strong><small id="topRole">Siswa</small></span><b>⌄</b></button>
+        </div>
+      </header>
+      <main id="mainContent" class="main-content" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toastRegion" class="toast-region" aria-live="polite"></div>
+  <script src="./app.js"></script>
+  <script src="./product-studio.js"></script>
+  <script src="./creative-ecosystem.js"></script>
+</body>
+</html>

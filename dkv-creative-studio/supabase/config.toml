@@ -1,0 +1,14 @@
+# Local Supabase CLI project metadata. Link this folder to the school's actual project with `supabase link`.
+project_id = "dkv-creative-studio"
+
+[functions.admin-manage-users]
+verify_jwt = true
+
+[functions.youtube-video-library]
+verify_jwt = true
+
+[functions.creative-showcase]
+verify_jwt = false
+
+[functions.creative-ai-tutor]
+verify_jwt = true

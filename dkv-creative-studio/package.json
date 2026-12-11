@@ -1,0 +1,32 @@
+{
+  "name": "dkv-creative-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/validate-academy-catalog.mjs && node scripts/validate-phase5.mjs && node scripts/validate-phase6.mjs && node scripts/validate-phase7.mjs && tsc --noEmit && vite build && node scripts/copy-legacy.mjs",
+    "typecheck": "tsc --noEmit",
+    "validate:academies": "node scripts/validate-academy-catalog.mjs",
+    "validate:phase5": "node scripts/validate-phase5.mjs",
+    "validate:phase6": "node scripts/validate-phase6.mjs",
+    "validate:phase7": "node scripts/validate-phase7.mjs",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.4",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  }
+}
